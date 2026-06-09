@@ -66,16 +66,15 @@ export default function HeroSection() {
             style={{
               fontFamily: "'Playfair Display', serif",
               fontWeight: 900,
-              fontSize: 'clamp(56px, 9vw, 112px)',
+              fontSize: 'clamp(40px, 8vw, 100px)',
               lineHeight: 1.05,
               color: 'var(--text)',
               marginBottom: '28px',
               letterSpacing: '-0.02em',
+              whiteSpace: 'nowrap',
             }}
           >
-            Vikas
-            <br />
-            Gupta
+            Vikas Gupta
           </motion.h1>
 
           {/* Tagline */}

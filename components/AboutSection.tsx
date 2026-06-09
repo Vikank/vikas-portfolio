@@ -148,9 +148,9 @@ export default function AboutSection() {
 
           {/* Stats */}
           <div
+            className="stats-grid"
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(3, 1fr)',
               gap: '20px',
             }}
           >
@@ -204,6 +204,15 @@ export default function AboutSection() {
         @media (min-width: 1024px) {
           .about-grid {
             grid-template-columns: 1fr 1fr !important;
+          }
+        }
+        .stats-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        @media (max-width: 767px) {
+          .stats-grid {
+            grid-template-columns: 1fr !important;
+            gap: 16px !important;
           }
         }
       ` }} />
