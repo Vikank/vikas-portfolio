@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vikas Gupta — Portfolio
+
+Personal portfolio website for Vikas Gupta, Senior Flutter Developer.
+
+**Live Site**: [vikas-portfolio.vercel.app](https://vikas-portfolio.vercel.app)
+
+## Tech Stack
+
+- Next.js 14 (App Router, TypeScript)
+- Tailwind CSS + CSS Variables
+- React Three Fiber + drei (3D Hero)
+- Framer Motion (animations)
+- Lucide React (icons)
+- Google Fonts: Playfair Display + DM Sans
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy to Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Push this repo to GitHub
+2. Visit https://vercel.com → New Project → Import your repo
+3. Framework: Next.js (auto-detected) — no changes needed
+4. Click Deploy
 
-## Learn More
+✅ Your site goes live at yourname.vercel.app
+✅ app-ads.txt is served at yourdomain.com/app-ads.txt (no config needed)
 
-To learn more about Next.js, take a look at the following resources:
+### Custom domain:
+Vercel Dashboard → Project → Settings → Domains → Add domain
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Redeploy after changes:
+Just `git push` to main — Vercel auto-deploys.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Key Files
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| File | Purpose |
+|------|---------|
+| `public/app-ads.txt` | Google AdMob verification |
+| `public/robots.txt` | SEO crawler permissions |
+| `components/HeroCanvas.tsx` | React Three Fiber 3D scene |
+| `app/globals.css` | Design system / color palette |
