@@ -80,13 +80,18 @@ export default function ContactSection() {
       id="contact"
       style={{
         background: 'var(--surface)',
-        padding: '120px 24px',
+        padding: '100px 24px',
+        minHeight: '100svh',
+        display: 'flex',
+        alignItems: 'center',
+        scrollMarginTop: '68px',
       }}
     >
       <div
         style={{
           maxWidth: '600px',
           margin: '0 auto',
+          width: '100%',
           textAlign: 'center',
         }}
       >

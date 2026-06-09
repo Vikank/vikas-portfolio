@@ -69,10 +69,14 @@ export default function AppsSection() {
       id="apps"
       style={{
         background: 'var(--bg)',
-        padding: '120px 24px',
+        padding: '100px 24px',
+        minHeight: '100svh',
+        display: 'flex',
+        alignItems: 'center',
+        scrollMarginTop: '68px',
       }}
     >
-      <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+      <div style={{ maxWidth: '1200px', margin: '0 auto', width: '100%' }}>
         {/* Header */}
         <div style={{ textAlign: 'center', marginBottom: '72px' }}>
           <p className="section-label" style={{ marginBottom: '16px' }}>
@@ -261,7 +265,9 @@ export default function AppsSection() {
 
             <a
               id="openup-waitlist-btn"
-              href="mailto:Vikank9891@gmail.com?subject=OpenUp Waitlist — I'm interested"
+              href="https://groups.google.com/g/openup-testers"
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-outline"
               style={{ width: '100%', justifyContent: 'center' }}
             >
