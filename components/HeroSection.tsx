@@ -109,7 +109,7 @@ export default function HeroSection() {
             </button>
             <a
               id="hero-resume-btn"
-              href="https://drive.google.com/file/d/1mKyhe4HLWqro0ZGlqc9W7MBbqLNm8go_/view?usp=sharing"
+              href="https://drive.google.com/file/d/100ePE9ij7lmji1FRtJMx4qlVl2RUYM6L/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary"
@@ -131,7 +131,8 @@ export default function HeroSection() {
         </div>
       </div>
 
-      <style dangerouslySetInnerHTML={{ __html: `
+      <style dangerouslySetInnerHTML={{
+        __html: `
         @media (min-width: 1024px) {
           .hero-grid {
             grid-template-columns: 1fr 1fr !important;

@@ -58,7 +58,7 @@ const contacts: ContactItem[] = [
     Icon: ({ size = 18, color = 'currentColor' }) => <FileText size={size} color={color} strokeWidth={1.75} />,
     label: 'Resume',
     text: 'View / Download Resume',
-    href: 'https://drive.google.com/file/d/1mKyhe4HLWqro0ZGlqc9W7MBbqLNm8go_/view?usp=sharing',
+    href: 'https://drive.google.com/file/d/100ePE9ij7lmji1FRtJMx4qlVl2RUYM6L/view?usp=sharing',
   },
 ]
 
@@ -230,7 +230,7 @@ export default function ContactSection() {
         >
           <a
             id="contact-download-resume-btn"
-            href="https://drive.google.com/file/d/1mKyhe4HLWqro0ZGlqc9W7MBbqLNm8go_/view?usp=sharing"
+            href="https://drive.google.com/file/d/100ePE9ij7lmji1FRtJMx4qlVl2RUYM6L/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"

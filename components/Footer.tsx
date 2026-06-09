@@ -17,7 +17,7 @@ export default function Footer() {
           letterSpacing: '0.02em',
         }}
       >
-        © 2025 Vikas Gupta · Flutter Developer · Delhi, India
+        © 2026 Vikas Gupta · Flutter Developer · Delhi, India
       </p>
     </footer>
   )
